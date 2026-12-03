@@ -39,6 +39,13 @@ export default function App() {
           <Route path="detection-reseaux-avant-travaux" element={<SousPage id="detectionAvantTravaux" />} />
           <Route path="localisation-reseaux-irrigation" element={<SousPage id="localisationIrrigation" />} />
           <Route path="cartographie-georeferencement-reseaux" element={<SousPage id="cartographieGeoreferencement" />} />
+          {/* Pages « matériel » (décembre 2026) */}
+          <Route path="detection-georadar" element={<SousPage id="detectionGeoradar" />} />
+          <Route path="sondes-tracables-localisateur" element={<SousPage id="sondesTracables" />} />
+          <Route path="detection-electromagnetique" element={<SousPage id="detectionElectromagnetique" />} />
+          <Route path="aiguilles-detectables" element={<SousPage id="aiguillesDetectables" />} />
+          <Route path="releve-gnss-topographie" element={<SousPage id="releveGnss" />} />
+          <Route path="logiciels-cartographie-topographie" element={<SousPage id="logicielsCartographie" />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

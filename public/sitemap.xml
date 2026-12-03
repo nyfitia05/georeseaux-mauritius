@@ -252,4 +252,112 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://www.georeseauxmauritius.com/detection-georadar/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.georeseauxmauritius.com/detection-georadar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.georeseauxmauritius.com/en/detection-georadar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.georeseauxmauritius.com/detection-georadar/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.georeseauxmauritius.com/en/detection-georadar/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.georeseauxmauritius.com/detection-georadar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.georeseauxmauritius.com/en/detection-georadar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.georeseauxmauritius.com/detection-georadar/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.georeseauxmauritius.com/sondes-tracables-localisateur/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.georeseauxmauritius.com/sondes-tracables-localisateur/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.georeseauxmauritius.com/en/sondes-tracables-localisateur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.georeseauxmauritius.com/sondes-tracables-localisateur/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.georeseauxmauritius.com/en/sondes-tracables-localisateur/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.georeseauxmauritius.com/sondes-tracables-localisateur/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.georeseauxmauritius.com/en/sondes-tracables-localisateur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.georeseauxmauritius.com/sondes-tracables-localisateur/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.georeseauxmauritius.com/detection-electromagnetique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.georeseauxmauritius.com/detection-electromagnetique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.georeseauxmauritius.com/en/detection-electromagnetique/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.georeseauxmauritius.com/detection-electromagnetique/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.georeseauxmauritius.com/en/detection-electromagnetique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.georeseauxmauritius.com/detection-electromagnetique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.georeseauxmauritius.com/en/detection-electromagnetique/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.georeseauxmauritius.com/detection-electromagnetique/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.georeseauxmauritius.com/aiguilles-detectables/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.georeseauxmauritius.com/aiguilles-detectables/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.georeseauxmauritius.com/en/aiguilles-detectables/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.georeseauxmauritius.com/aiguilles-detectables/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.georeseauxmauritius.com/en/aiguilles-detectables/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.georeseauxmauritius.com/aiguilles-detectables/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.georeseauxmauritius.com/en/aiguilles-detectables/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.georeseauxmauritius.com/aiguilles-detectables/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.georeseauxmauritius.com/releve-gnss-topographie/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.georeseauxmauritius.com/releve-gnss-topographie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.georeseauxmauritius.com/en/releve-gnss-topographie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.georeseauxmauritius.com/releve-gnss-topographie/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.georeseauxmauritius.com/en/releve-gnss-topographie/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.georeseauxmauritius.com/releve-gnss-topographie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.georeseauxmauritius.com/en/releve-gnss-topographie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.georeseauxmauritius.com/releve-gnss-topographie/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.georeseauxmauritius.com/logiciels-cartographie-topographie/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.georeseauxmauritius.com/logiciels-cartographie-topographie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.georeseauxmauritius.com/en/logiciels-cartographie-topographie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.georeseauxmauritius.com/logiciels-cartographie-topographie/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.georeseauxmauritius.com/en/logiciels-cartographie-topographie/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.georeseauxmauritius.com/logiciels-cartographie-topographie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.georeseauxmauritius.com/en/logiciels-cartographie-topographie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.georeseauxmauritius.com/logiciels-cartographie-topographie/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

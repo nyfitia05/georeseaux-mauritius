@@ -1092,7 +1092,7 @@ export interface SousPage {
   sections: { heading: string; text: string }[];
 }
 
-export const sousPages: Record<"localisationCanalisations" | "detectionAvantTravaux" | "localisationIrrigation" | "cartographieGeoreferencement", SousPage> = {
+export const sousPages: Record<"localisationCanalisations" | "detectionAvantTravaux" | "localisationIrrigation" | "cartographieGeoreferencement" | "detectionGeoradar" | "sondesTracables" | "detectionElectromagnetique" | "aiguillesDetectables" | "releveGnss" | "logicielsCartographie", SousPage> = {
   localisationCanalisations: {
     "path": "/localisation-canalisations/",
     "label": "Localisation de canalisations",
@@ -1219,6 +1219,259 @@ export const sousPages: Record<"localisationCanalisations" | "detectionAvantTrav
       {
         "heading": "Demande d’information ou de devis",
         "text": "Demandez un devis en précisant les formats et la précision attendus. Notre équipe précisera la faisabilité et le périmètre proposé après examen des informations transmises."
+      }
+    ]
+  },
+  // Pages « matériel » (décembre 2026) : géoradar, sondes, électromagnétique, aiguilles, GNSS, logiciels.
+  detectionGeoradar: {
+    "path": "/detection-georadar/",
+    "label": "Géoradar",
+    "seo": {
+      "title": "Détection de réseaux au géoradar à Maurice",
+      "description": "Géoradar (radar de sol) pour repérer réseaux, gaines et ouvrages enterrés, métalliques ou non, à Maurice et Rodrigues, sans terrassement. GEORESEAUX MAURITIUS."
+    },
+    "h1": "Détection de réseaux au géoradar à Maurice et Rodrigues",
+    "heroImage": "/img/secteurs/entreprises-tp-vrd.jpg",
+    "image": "/img/technologies/georadar.jpg",
+    "imageAlt": "Géoradar poussé sur une voirie pour détecter des réseaux enterrés",
+    "intro": [
+      "Le géoradar, aussi appelé radar de sol, envoie des ondes dans le sol et enregistre leurs échos. Chaque réseau, gaine ou ouvrage enterré renvoie une partie du signal, ce qui permet de le repérer sans creuser.",
+      "Il complète la détection électromagnétique : il voit aussi les conduites en PVC, en polyéthylène ou en béton, qui ne conduisent pas le courant."
+    ],
+    "tags": [
+      "Radar de sol",
+      "Réseaux métalliques et non métalliques"
+    ],
+    "sections": [
+      {
+        "heading": "Ce que le géoradar permet de repérer",
+        "text": "Conduites d’eau et d’assainissement en plastique, fourreaux et gaines vides, câbles, massifs en béton, regards enfouis et cavités. Il donne une position en plan et une indication de profondeur, à confirmer selon le terrain."
+      },
+      {
+        "heading": "Comment se déroule le relevé",
+        "text": "Nous passons l’appareil en lignes parallèles et croisées sur la zone à étudier. Les échos sont lus sur place, les tracés sont marqués au sol, puis les données sont traitées pour établir le plan."
+      },
+      {
+        "heading": "Les limites à connaître",
+        "text": "La profondeur atteinte dépend du sol. Les sols argileux, très humides ou chargés en sel réduisent la portée du signal. Les remblais hétérogènes et les surfaces encombrées compliquent aussi la lecture. C’est pourquoi le géoradar est souvent combiné à d’autres méthodes."
+      },
+      {
+        "heading": "Pour quels chantiers ?",
+        "text": "Préparation de terrassements, voiries et VRD, projets de smart cities et morcellements, hôtels et domaines où les plans des réseaux sont incomplets, études avant extension d’un bâtiment."
+      },
+      {
+        "heading": "Demande d’information ou de devis",
+        "text": "Indiquez la surface à étudier, la nature du sol si vous la connaissez et les plans disponibles. Notre équipe précisera la faisabilité et la méthode proposée après examen des informations transmises."
+      }
+    ]
+  },
+  sondesTracables: {
+    "path": "/sondes-tracables-localisateur/",
+    "label": "Sondes traçables",
+    "seo": {
+      "title": "Sondes traçables et localisateur de sonde à Maurice",
+      "description": "Sondes émettrices et localisateur pour suivre le tracé d’une canalisation non métallique ou d’une évacuation à Maurice et Rodrigues. GEORESEAUX MAURITIUS."
+    },
+    "h1": "Sondes traçables et localisateur de sonde à Maurice et Rodrigues",
+    "heroImage": "/img/exemples/voirie-urbaine.jpg",
+    "image": "/img/reseaux/ouvrages-accessoires.jpg",
+    "imageAlt": "Regard d’accès utilisé pour introduire une sonde traçable dans une canalisation",
+    "intro": [
+      "Une sonde traçable est un petit émetteur que l’on fait avancer à l’intérieur d’une canalisation. En surface, le localisateur capte son signal et indique sa position et sa profondeur.",
+      "C’est la méthode de référence pour suivre une conduite en PVC, en béton ou en grès, qu’aucun courant ne peut parcourir."
+    ],
+    "tags": [
+      "Sonde émettrice",
+      "Canalisations non métalliques"
+    ],
+    "sections": [
+      {
+        "heading": "Quand utiliser une sonde ?",
+        "text": "Pour retrouver le tracé d’une évacuation d’eaux usées ou pluviales, d’un réseau d’irrigation en plastique, d’un fourreau vide ou d’une conduite dont on connaît seulement l’entrée et la sortie."
+      },
+      {
+        "heading": "Comment la sonde est introduite",
+        "text": "La sonde est poussée par un regard, un tampon de visite ou une extrémité de tuyau, au bout d’une aiguille ou fixée sur une caméra d’inspection. Elle peut aussi être entraînée par l’eau dans certains réseaux."
+      },
+      {
+        "heading": "Le rôle du localisateur",
+        "text": "Le localisateur est réglé sur la fréquence de la sonde. L’opérateur le déplace en surface jusqu’au point où le signal est le plus net, marque ce point au sol, puis recommence quelques mètres plus loin pour suivre le tracé."
+      },
+      {
+        "heading": "Ce que vous obtenez",
+        "text": "Un tracé marqué au sol, avec des profondeurs indicatives à chaque point. Les points peuvent ensuite être relevés au GNSS et reportés sur un plan."
+      },
+      {
+        "heading": "Demande d’information ou de devis",
+        "text": "Précisez le type de canalisation, son diamètre et les accès disponibles (regards, tampons, extrémités). Notre équipe précisera la faisabilité et le périmètre proposé après examen des informations transmises."
+      }
+    ]
+  },
+  detectionElectromagnetique: {
+    "path": "/detection-electromagnetique/",
+    "label": "Détection électromagnétique",
+    "seo": {
+      "title": "Détection électromagnétique de réseaux à Maurice",
+      "description": "Détecteur électromagnétique et générateur pour localiser câbles et conduites métalliques enterrés à Maurice et Rodrigues, avant travaux. GEORESEAUX MAURITIUS."
+    },
+    "h1": "Détection électromagnétique de réseaux à Maurice et Rodrigues",
+    "heroImage": "/img/exemples/voirie-urbaine.jpg",
+    "image": "/img/technologies/detection-electromagnetique.jpg",
+    "imageAlt": "Détecteur électromagnétique utilisé le long d’une voirie",
+    "intro": [
+      "Le détecteur électromagnétique capte le champ magnétique qui entoure un câble ou une conduite métallique parcourus par un courant. Il permet de suivre leur tracé depuis la surface et d’estimer leur profondeur.",
+      "C’est l’outil de base du repérage de réseaux avant travaux, utilisé seul ou avec le géoradar."
+    ],
+    "tags": [
+      "Câbles et conduites métalliques",
+      "Repérage avant travaux"
+    ],
+    "sections": [
+      {
+        "heading": "Mode passif et mode actif",
+        "text": "En mode passif, l’appareil capte les signaux déjà présents, comme ceux des câbles électriques sous tension. En mode actif, un générateur injecte un signal sur le réseau, par connexion directe ou par induction, ce qui rend le tracé plus net et permet d’identifier un réseau précis."
+      },
+      {
+        "heading": "Ce qu’il permet de localiser",
+        "text": "Câbles électriques et d’éclairage, câbles de télécommunication, conduites d’eau en fonte ou en acier, réseaux de gaz métalliques, ainsi que les conduites non métalliques équipées d’un fil traceur."
+      },
+      {
+        "heading": "Les limites",
+        "text": "Un tuyau en PVC ou en béton sans fil traceur ne conduit pas le signal : il faut alors une sonde, une aiguille détectable ou le géoradar. Plusieurs réseaux proches peuvent aussi se perturber, d’où l’intérêt du mode actif."
+      },
+      {
+        "heading": "Ce que vous obtenez",
+        "text": "Les tracés marqués au sol à la peinture ou par piquets, avec des profondeurs indicatives, et si la mission le prévoit, un relevé GNSS et un plan des réseaux."
+      },
+      {
+        "heading": "Demande d’information ou de devis",
+        "text": "Indiquez l’emprise du chantier, les réseaux supposés présents et les plans dont vous disposez. Notre équipe précisera la faisabilité et le périmètre proposé après examen des informations transmises."
+      }
+    ]
+  },
+  aiguillesDetectables: {
+    "path": "/aiguilles-detectables/",
+    "label": "Aiguilles détectables",
+    "seo": {
+      "title": "Aiguilles détectables : tracé de gaines et fourreaux à Maurice",
+      "description": "Aiguille détectable (jonc traçable) pour suivre le tracé de fourreaux, gaines et petites canalisations non métalliques à Maurice et Rodrigues."
+    },
+    "h1": "Aiguilles détectables à Maurice et Rodrigues",
+    "heroImage": "/img/exemples/residence.jpg",
+    "image": "/img/reseaux/eaux-pluviales.jpg",
+    "imageAlt": "Évacuation d’eaux pluviales dont le tracé peut être suivi avec une aiguille détectable",
+    "intro": [
+      "Une aiguille détectable est un jonc souple qui contient un conducteur. On la pousse dans un fourreau, une gaine ou une petite canalisation, puis on y injecte un signal pour suivre son trajet depuis la surface.",
+      "Elle rend détectables des réseaux qui ne le sont pas : gaines vides, fourreaux en plastique, petites évacuations."
+    ],
+    "tags": [
+      "Jonc traçable",
+      "Fourreaux, gaines et petites conduites"
+    ],
+    "sections": [
+      {
+        "heading": "Quand utiliser une aiguille ?",
+        "text": "Pour retrouver le passage d’une gaine électrique ou télécom, vérifier qu’un fourreau est libre et où il ressort, ou suivre une petite évacuation trop étroite pour une caméra."
+      },
+      {
+        "heading": "Comment se déroule le repérage",
+        "text": "L’aiguille est poussée depuis une chambre de tirage, un regard ou l’extrémité du tuyau. Le générateur est raccordé à l’aiguille, puis le localisateur suit le signal en surface. Une sonde peut aussi être fixée en bout d’aiguille."
+      },
+      {
+        "heading": "Les limites",
+        "text": "La longueur que l’on peut parcourir dépend du diamètre, des coudes et de l’encombrement du conduit. Un fourreau écrasé ou bouché arrête l’aiguille : ce point est alors repéré, ce qui est déjà une information utile."
+      },
+      {
+        "heading": "Ce que vous obtenez",
+        "text": "Le tracé marqué au sol, les points de blocage éventuels et des profondeurs indicatives, puis un report sur plan si la mission le prévoit."
+      },
+      {
+        "heading": "Demande d’information ou de devis",
+        "text": "Précisez le type de gaine ou de conduit, son diamètre approximatif et les accès disponibles. Notre équipe précisera la faisabilité et le périmètre proposé après examen des informations transmises."
+      }
+    ]
+  },
+  releveGnss: {
+    "path": "/releve-gnss-topographie/",
+    "label": "Relevé GNSS et topographie",
+    "seo": {
+      "title": "Relevé GNSS et canne topographique à Maurice",
+      "description": "Récepteur GNSS sur canne topographique pour géoréférencer réseaux enterrés, regards et ouvrages à Maurice et Rodrigues. GEORESEAUX MAURITIUS."
+    },
+    "h1": "Relevé GNSS et canne topographique à Maurice et Rodrigues",
+    "heroImage": "/img/secteurs/collectivites.jpg",
+    "image": "/img/technologies/positionnement-georeferencement.jpg",
+    "imageAlt": "Contrôleur de terrain affichant un relevé de réseaux géoréférencé",
+    "intro": [
+      "Une fois les réseaux détectés et marqués au sol, il faut fixer leur position. Le récepteur GNSS, monté sur une canne topographique, mesure les coordonnées de chaque point relevé.",
+      "C’est ce qui transforme des marques de peinture, qui s’effacent, en un plan durable et réutilisable."
+    ],
+    "tags": [
+      "Géoréférencement",
+      "Points, tracés et ouvrages"
+    ],
+    "sections": [
+      {
+        "heading": "Ce que l’on relève",
+        "text": "Les points des tracés détectés, les regards, vannes, bouches et chambres, les changements de direction et les points où la profondeur a été mesurée. Chaque point reçoit un code qui indique le type de réseau."
+      },
+      {
+        "heading": "La précision",
+        "text": "Avec un service de correction en temps réel, un récepteur GNSS peut atteindre une précision centimétrique lorsque la réception satellite est bonne. Sous les arbres, près des bâtiments hauts ou en intérieur, la précision baisse : nous utilisons alors d’autres méthodes de mesure."
+      },
+      {
+        "heading": "Le système de coordonnées",
+        "text": "Les points sont fournis dans le système de coordonnées demandé par le client ou par le projet, pour pouvoir être superposés aux plans existants."
+      },
+      {
+        "heading": "Pour quels projets ?",
+        "text": "Plans de récolement, préparation de chantiers et de VRD, inventaire des réseaux d’un hôtel, d’un golf ou d’un domaine, mise à jour de plans anciens ou incomplets."
+      },
+      {
+        "heading": "Demande d’information ou de devis",
+        "text": "Indiquez l’emprise, le nombre approximatif de réseaux et le système de coordonnées attendu. Notre équipe précisera la faisabilité et le périmètre proposé après examen des informations transmises."
+      }
+    ]
+  },
+  logicielsCartographie: {
+    "path": "/logiciels-cartographie-topographie/",
+    "label": "Logiciels de cartographie",
+    "seo": {
+      "title": "Cartographie SIG et DAO des réseaux à Maurice",
+      "description": "Logiciels de cartographie et de topographie pour produire les plans de réseaux en DAO et SIG : DWG, DXF, SHP, KML, PDF. Maurice et Rodrigues."
+    },
+    "h1": "Logiciels de cartographie et de topographie",
+    "heroImage": "/img/accueil/carto.png",
+    "image": "/img/global/carto.png",
+    "imageAlt": "Extrait de plan de réseaux produit avec un logiciel de cartographie",
+    "intro": [
+      "Les relevés de terrain n’ont de valeur que s’ils deviennent un plan lisible. Nos logiciels de topographie traitent les points mesurés, et nos logiciels de cartographie les transforment en plans de réseaux en DAO ou en SIG.",
+      "Le plan est livré dans le format que vos équipes, votre bureau d’études ou votre architecte utilisent déjà."
+    ],
+    "tags": [
+      "DAO et SIG",
+      "Plans de réseaux"
+    ],
+    "sections": [
+      {
+        "heading": "Du terrain au plan",
+        "text": "Les points GNSS et les mesures sont importés, contrôlés et reliés entre eux. Chaque réseau est dessiné avec son type, sa couleur conventionnelle, sa profondeur indicative et sa classe de précision lorsqu’elle est demandée."
+      },
+      {
+        "heading": "Les formats livrés",
+        "text": "Plans DAO en DWG ou DXF, couches SIG en SHP ou GeoPackage, fichiers KML ou KMZ pour une lecture simple sur Google Earth, et plans PDF prêts à imprimer."
+      },
+      {
+        "heading": "Plan de récolement et mise à jour",
+        "text": "Nous pouvons reprendre un plan existant, y superposer les réseaux détectés et signaler les écarts. C’est souvent le cas pour les hôtels, les golfs et les domaines dont les plans d’origine sont incomplets."
+      },
+      {
+        "heading": "À qui s’adresse cette prestation ?",
+        "text": "Bureaux d’études, architectes, promoteurs, entreprises de construction, gestionnaires de domaines et collectivités. Le contenu du plan est défini avec vous avant l’intervention."
+      },
+      {
+        "heading": "Demande d’information ou de devis",
+        "text": "Indiquez le format attendu, le système de coordonnées et les plans existants que vous pouvez transmettre. Notre équipe précisera le périmètre proposé après examen des informations transmises."
       }
     ]
   },

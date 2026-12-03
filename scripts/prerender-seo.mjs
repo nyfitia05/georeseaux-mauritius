@@ -42,6 +42,13 @@ const ROUTES = [
   { path: "/detection-reseaux-avant-travaux/", seo: (c) => c.sousPages.detectionAvantTravaux.seo },
   { path: "/localisation-reseaux-irrigation/", seo: (c) => c.sousPages.localisationIrrigation.seo },
   { path: "/cartographie-georeferencement-reseaux/", seo: (c) => c.sousPages.cartographieGeoreferencement.seo },
+  // Pages « matériel » (décembre 2026)
+  { path: "/detection-georadar/", seo: (c) => c.sousPages.detectionGeoradar.seo },
+  { path: "/sondes-tracables-localisateur/", seo: (c) => c.sousPages.sondesTracables.seo },
+  { path: "/detection-electromagnetique/", seo: (c) => c.sousPages.detectionElectromagnetique.seo },
+  { path: "/aiguilles-detectables/", seo: (c) => c.sousPages.aiguillesDetectables.seo },
+  { path: "/releve-gnss-topographie/", seo: (c) => c.sousPages.releveGnss.seo },
+  { path: "/logiciels-cartographie-topographie/", seo: (c) => c.sousPages.logicielsCartographie.seo },
   {
     path: "/devis-express/",
     // Mêmes textes que src/pages/DevisExpress.tsx.
