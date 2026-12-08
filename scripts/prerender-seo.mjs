@@ -13,6 +13,12 @@
  * page. Rien ne change à l'affichage : le corps de la page et le JavaScript
  * sont exactement les mêmes.
  *
+ * Contenu (décembre 2026) : le script fabrique aussi le texte complet de chaque
+ * page (src/entry-server.tsx) et le place dans <div id="root">. Google reçoit
+ * ainsi une page remplie dès le premier chargement. Si cette étape échoue pour
+ * une raison quelconque, la page garde l'ancien comportement (corps vide rempli
+ * par le JavaScript) : le build ne casse jamais à cause d'elle.
+ *
  * Les textes (titres, descriptions) sont lus dans src/data/content.fr.ts et
  * content.en.ts, comme sur le site : une correction de wording dans ces
  * fichiers est reprise automatiquement ici au prochain build.
@@ -116,17 +122,78 @@ function renderHead(template, { lang, title, description, canonical, urlFr, urlE
   return html.replace("</head>", `    ${alternates}\n  </head>`);
 }
 
+/**
+ * Construit src/entry-server.tsx pour Node (dossier dist-ssr/, jamais mis en
+ * ligne). Renvoie l'adresse du fichier construit, ou null en cas d'échec.
+ */
+async function buildServerEntry() {
+  try {
+    const { build } = await import("vite");
+    const outDir = path.join(ROOT, "dist-ssr");
+    await build({
+      root: ROOT,
+      logLevel: "warn",
+      // Tout est inclus dans un seul fichier : pas de souci de format des
+      // bibliothèques (gsap, lenis, react-router…) au moment de l'exécuter.
+      ssr: { noExternal: true, target: "node" },
+      build: {
+        ssr: path.join(ROOT, "src/entry-server.tsx"),
+        outDir,
+        emptyOutDir: true,
+        copyPublicDir: false,
+        rollupOptions: { output: { format: "esm", entryFileNames: "entry-server.mjs" } },
+      },
+    });
+    return pathToFileURL(path.join(outDir, "entry-server.mjs")).href;
+  } catch (err) {
+    console.warn(`Pré-rendu du contenu désactivé (construction impossible) : ${err?.message ?? err}`);
+    return null;
+  }
+}
+
+/** Charge le moteur de rendu pour une langue (une copie séparée par langue). */
+async function loadRenderer(entryUrl, lang) {
+  if (!entryUrl) return null;
+  try {
+    globalThis.__SSR_LANG__ = lang;
+    const mod = await import(`${entryUrl}?lang=${lang}`);
+    return typeof mod.render === "function" ? mod.render : null;
+  } catch (err) {
+    console.warn(`Pré-rendu du contenu désactivé pour "${lang}" : ${err?.message ?? err}`);
+    return null;
+  } finally {
+    delete globalThis.__SSR_LANG__;
+  }
+}
+
+/** Fabrique le HTML d'une page ; null si quelque chose échoue. */
+function renderBody(render, url) {
+  if (!render) return null;
+  try {
+    const html = render(url);
+    return typeof html === "string" && html.length > 0 ? html : null;
+  } catch (err) {
+    console.warn(`Pré-rendu du contenu impossible pour ${url} : ${err?.message ?? err}`);
+    return null;
+  }
+}
+
 const template = await readFile(path.join(DIST, "index.html"), "utf8");
 const content = { fr: await loadContent("content.fr.ts"), en: await loadContent("content.en.ts") };
+const entryUrl = await buildServerEntry();
+const renderers = { fr: await loadRenderer(entryUrl, "fr"), en: await loadRenderer(entryUrl, "en") };
+const ROOT_DIV = '<div id="root"></div>';
+if (!template.includes(ROOT_DIV)) console.warn('Pré-rendu du contenu : <div id="root"></div> introuvable dans dist/index.html.');
 
 let count = 0;
+let filled = 0;
 for (const route of ROUTES) {
   for (const lang of ["fr", "en"]) {
     const { title, description } = route.seo(content[lang], lang);
     if (!title || !description) throw new Error(`Titre ou description manquant : ${lang} ${route.path}`);
     const urlFr = urlFor("fr", route.path);
     const urlEn = urlFor("en", route.path);
-    const html = renderHead(template, {
+    let html = renderHead(template, {
       lang,
       title,
       description,
@@ -134,10 +201,15 @@ for (const route of ROUTES) {
       urlFr,
       urlEn,
     });
+    const body = renderBody(renderers[lang], lang === "en" ? (route.path === "/" ? "/en/" : "/en" + route.path) : route.path);
+    if (body && html.includes(ROOT_DIV)) {
+      html = html.replace(ROOT_DIV, () => `<div id="root">${body}</div>`);
+      filled++;
+    }
     const outDir = path.join(DIST, lang === "en" ? "en" : "", route.path);
     await mkdir(outDir, { recursive: true });
     await writeFile(path.join(outDir, "index.html"), html);
     count++;
   }
 }
-console.log(`Pré-rendu SEO : ${count} pages écrites dans dist/.`);
+console.log(`Pré-rendu SEO : ${count} pages écrites dans dist/, dont ${filled} avec leur contenu complet.`);

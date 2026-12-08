@@ -37,7 +37,11 @@ export function pathFor(target: Lang, path: string): string {
 }
 
 function detectLang(): Lang {
-  if (typeof window === "undefined") return "fr";
+  // Pré-rendu (scripts/prerender-seo.mjs) : pas de navigateur, la langue de
+  // la page à fabriquer est donnée par le script.
+  if (typeof window === "undefined") {
+    return (globalThis as { __SSR_LANG__?: string }).__SSR_LANG__ === "en" ? "en" : "fr";
+  }
   const { pathname, search, hash } = window.location;
   // Ancien lien ?lang=en / ?lang=fr : on redirige vers la bonne adresse.
   const params = new URLSearchParams(search);
