@@ -1,5 +1,8 @@
 import { Seo } from "@/components/Seo";
 import { Container } from "@/components/Container";
+import { SectionHeading } from "@/components/SectionHeading";
+import { Reveal } from "@/components/Reveal";
+import { cn } from "@/lib/utils";
 import { CardGrid } from "@/components/CardGrid";
 import { PageHero } from "@/sections/PageHero";
 import { CtaBanner } from "@/sections/CtaBanner";
@@ -17,6 +20,17 @@ export default function Secteurs() {
           <CardGrid items={secteurs.items} columns={4} />
         </Container>
       </section>
+
+      {secteurs.details.map((d, i) => (
+        <section key={d.heading} className={cn("py-[35px]", i % 2 === 0 ? "bg-blue-50/60" : "bg-paper")}>
+          <Container className="max-w-3xl">
+            <SectionHeading className="mb-4">{d.heading}</SectionHeading>
+            <Reveal>
+              <p className="text-lg leading-relaxed text-ink-soft">{d.text}</p>
+            </Reveal>
+          </Container>
+        </section>
+      ))}
 
       <CtaBanner label={t("Demander un devis", "Request a quote")} to={nav.devisCta.href} />
     </>

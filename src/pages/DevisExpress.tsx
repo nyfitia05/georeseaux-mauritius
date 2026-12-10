@@ -21,7 +21,7 @@ export default function DevisExpress() {
   return (
     <>
       <Seo
-        title={`${home.closing.heading} | GEORESEAUX MAURITIUS`}
+        title={`${home.closing.heading} | Georeseaux Mauritius`}
         description={t(
           "Parlez-nous de votre site : transmettez vos plans et informations, GEORESEAUX MAURITIUS étudie votre besoin et définit l'intervention adaptée à l'Île Maurice.",
           "Tell us about your site: share your plans and information, and GEORESEAUX MAURITIUS will review your needs and define the right intervention in Mauritius.",

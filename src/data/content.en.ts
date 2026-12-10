@@ -79,6 +79,7 @@ export const home: typeof FR.home = {
   },
   hero: {
     h1: "Detect. Locate. Map.",
+    h1Seo: "Underground utility detection and mapping in Mauritius",
     cta: "Request a quote",
     body: "From locating buried networks to mapping and monitoring them, GEORESEAUX MAURITIUS helps site managers understand and keep track of their infrastructure.",
   },
@@ -381,7 +382,7 @@ export const pageCartographie: typeof FR.pageCartographie = {
 
 export const detection: typeof FR.detection = {
   seo: {
-    title: "Underground Network Detection | GEORESEAUX MAURITIUS",
+    title: "Underground Utility Detection in Mauritius | Georeseaux Mauritius",
     description: "Underground network detection in Mauritius: ground-penetrating radar, electromagnetic detection, traceable sondes and access point surveys, without destructive works.",
   },
   hero: {
@@ -427,7 +428,7 @@ export const detection: typeof FR.detection = {
 
 export const releves: typeof FR.releves = {
   seo: {
-    title: "Underground Network Mapping | GEORESEAUX MAURITIUS",
+    title: "Underground Network Mapping in Mauritius | Georeseaux Mauritius",
     description: "Underground network mapping in Mauritius: routes, structures, measured depths and georeferencing, delivered as clear and usable plans.",
   },
   hero: {
@@ -450,7 +451,7 @@ export const releves: typeof FR.releves = {
 
 export const cartographiePatrimoniale: typeof FR.cartographiePatrimoniale = {
   seo: {
-    title: "Network Asset Mapping | GEORESEAUX MAURITIUS",
+    title: "Utility Asset Mapping in Mauritius | Georeseaux Mauritius",
     description: "Network asset mapping in Mauritius: rebuild the technical memory of your networks, building by building or zone by zone, and update it at every intervention.",
   },
   hero: {
@@ -463,12 +464,18 @@ export const cartographiePatrimoniale: typeof FR.cartographiePatrimoniale = {
   },
   flow: ["INVESTIGATE", "LOCATE", "SURVEY", "MAP", "CAPITALISE"],
   cta: "Discuss my mapping project",
+  details: [
+    { heading: "Why map your utility assets?", text: "Without a reliable plan, every leak, extension or construction job starts with a search. An up-to-date map saves time for technical teams, lowers the risk of damaging a network during works and makes it easier to work with contractors and engineering firms." },
+    { heading: "What the map contains", text: "The routes of the identified networks, manholes, valves and other structures, depths where they can be measured, and georeferencing of every element. The plan is delivered in a usable format, GIS or CAD, to suit your tools." },
+    { heading: "Step by step", text: "You can start with the most sensitive area, one building or a single type of network. After each new intervention, the information gathered is added to the existing plan, so the site's technical memory grows over time without starting again." },
+    { heading: "Which sites?", text: "Residences and condominiums, hotels, industrial sites, golf courses, farms and estates, and local authorities: any site in Mauritius or Rodrigues whose underground networks have changed over the years." },
+  ],
 };
 
 // Monitoring pages are no longer published on the Mauritius site.
 export const monitoring: typeof FR.monitoring = {
   seo: {
-    title: "Network & Equipment Monitoring | GEORESEAUX MAURITIUS",
+    title: "Network & Equipment Monitoring in Mauritius | Georeseaux Mauritius",
     description: "Remote monitoring of water networks in Mauritius: consumption, levels, lift and booster stations, boreholes and alerts when anomalies occur.",
   },
   hero: {
@@ -499,7 +506,7 @@ export const monitoring: typeof FR.monitoring = {
 
 export const copropriete: typeof FR.copropriete = {
   seo: {
-    title: "Condominium Network Plans & Mapping | GEORESEAUX MAURITIUS",
+    title: "Condominium Utility Plans in Mauritius | Georeseaux Mauritius",
     description: "Condominium network plans and mapping in Mauritius: network investigation, location of routes and manholes, and creation or update of plans.",
   },
   hero: {
@@ -529,7 +536,7 @@ export const copropriete: typeof FR.copropriete = {
 
 export const secteurs: typeof FR.secteurs = {
   seo: {
-    title: "Our Sectors | GEORESEAUX MAURITIUS",
+    title: "Sectors We Serve in Mauritius | Georeseaux Mauritius",
     description: "Property managers, hotels, industry, local authorities, developers and contractors: GEORESEAUX MAURITIUS detection and mapping solutions for every sector.",
   },
   hero: { h1: "Solutions tailored to every property" },
@@ -546,6 +553,12 @@ export const secteurs: typeof FR.secteurs = {
     { title: "Developers & project owners", text: "Field investigation • Location • Surveys • Mapping." },
     { title: "Network operators & managers", text: "Detection • Location • Mapping • Monitoring." },
   ] satisfies CardItem[],
+  details: [
+    { heading: "Condominiums, property managers and asset owners", text: "Utility plans for a residence are often incomplete or lost after years of works. We trace the pipes and find the manholes, then create or update the plan, building by building if needed." },
+    { heading: "Hotels and establishments", text: "On a hotel site, water, irrigation, power and telecom networks cross under gardens, paths and pool areas. A clear map helps technical teams act quickly and plan renovation work without damage." },
+    { heading: "Contractors, developers and engineering firms", text: "Before excavation or trenching, we locate the utilities within the work area and mark them on the ground. The survey can be delivered as a georeferenced plan for design studies and the project file." },
+    { heading: "Industry, local authorities and network operators", text: "On large sites and public networks, we work zone by zone or by network type. The information collected is structured to feed a GIS and to extend the existing records after each new intervention." },
+  ],
 };
 
 export const secteursMenu: typeof FR.secteursMenu = [
@@ -559,7 +572,7 @@ export const secteursMenu: typeof FR.secteursMenu = [
 
 export const methodologie: typeof FR.methodologie = {
   seo: {
-    title: "Methodology | GEORESEAUX MAURITIUS",
+    title: "Utility Detection Method in Mauritius | Georeseaux Mauritius",
     description: "The GEORESEAUX MAURITIUS method in 6 steps: needs analysis, preparation, field investigation, data processing, mapping and final delivery.",
   },
   hero: { h1: "From needs analysis to final delivery" },
@@ -575,7 +588,7 @@ export const methodologie: typeof FR.methodologie = {
 
 export const aPropos: typeof FR.aPropos = {
   seo: {
-    title: "About Us | GEORESEAUX MAURITIUS",
+    title: "About Georeseaux Mauritius, Underground Utilities in Mauritius",
     description: "GEORESEAUX MAURITIUS helps professionals and asset managers in Mauritius understand their underground networks and infrastructure.",
   },
   hero: {
@@ -593,11 +606,17 @@ export const aPropos: typeof FR.aPropos = {
       "Responsiveness",
     ],
   },
+  details: [
+    { heading: "What we do in Mauritius and Rodrigues", text: "GEORESEAUX MAURITIUS detects, locates and maps underground utilities: drinking water, wastewater and stormwater, irrigation, electricity, telecom and fibre, and outdoor lighting. An assignment can be as simple as tracing one route before works, or as complete as a full georeferenced site plan that is updated after each intervention." },
+    { heading: "Several technologies, chosen for each site", text: "No single method finds every utility in every type of ground. Depending on the pipes and cables, their depth and the surroundings, we combine ground-penetrating radar, electromagnetic locating, traceable sondes and traceable rodders. The positions found are then georeferenced with GNSS and drawn on a plan, in GIS or CAD." },
+    { heading: "Who we work with", text: "Property managers and condominiums, hotels, industry, local authorities, developers and project owners, engineering firms, contractors and network operators. Every request is reviewed case by case, based on the plans and information you already have." },
+    { heading: "Part of Water Leak Group", text: "GEORESEAUX MAURITIUS is part of Water Leak Group, which brings together leak detection, network mapping, water monitoring and technical training in Mauritius. When a leak is involved, the search is handled by Water Leak Expert, the group's leak detection business." },
+  ],
 };
 
 export const devis: typeof FR.devis = {
   seo: {
-    title: "Prepare a Quote | GEORESEAUX MAURITIUS",
+    title: "Utility Detection Quote in Mauritius | Georeseaux Mauritius",
     description: "Prepare your quote for network detection or mapping in Mauritius: describe your site and your needs, and GEORESEAUX MAURITIUS will review your request.",
   },
   hero: {
@@ -757,7 +776,7 @@ export const sousPages: typeof FR.sousPages = {
     "path": "/localisation-canalisations/",
     "label": "Underground Pipe Locating Mauritius",
     "seo": {
-      "title": "Underground Pipe Locating Mauritius | GEORESEAUX MAURITIUS",
+      "title": "Underground Pipe Locating Mauritius | Georeseaux Mauritius",
       "description": "Underground pipe locating in Mauritius and Rodrigues: finding the route of buried pipes for maintenance, repairs and construction. GEORESEAUX MAURITIUS."
     },
     "h1": "Underground Pipe Locating Mauritius",
@@ -779,7 +798,7 @@ export const sousPages: typeof FR.sousPages = {
     "path": "/detection-reseaux-avant-travaux/",
     "label": "Utility Detection Before Excavation Mauritius",
     "seo": {
-      "title": "Utility Detection Before Excavation Mauritius | GEORESEAUX MAURITIUS",
+      "title": "Utility Detection Before Excavation Mauritius | Georeseaux Mauritius",
       "description": "Utility detection before excavation in Mauritius and Rodrigues: locating buried services to prepare construction and earthworks. GEORESEAUX MAURITIUS."
     },
     "h1": "Utility Detection Before Excavation Mauritius",
@@ -801,7 +820,7 @@ export const sousPages: typeof FR.sousPages = {
     "path": "/localisation-reseaux-irrigation/",
     "label": "Irrigation Pipeline Locating Mauritius",
     "seo": {
-      "title": "Irrigation Pipeline Locating Mauritius | GEORESEAUX MAURITIUS",
+      "title": "Irrigation Pipeline Locating Mauritius | Georeseaux Mauritius",
       "description": "Irrigation pipeline locating in Mauritius and Rodrigues: finding buried irrigation pipes on golf courses, estates and agricultural land."
     },
     "h1": "Irrigation Pipeline Locating Mauritius",
@@ -823,7 +842,7 @@ export const sousPages: typeof FR.sousPages = {
     "path": "/cartographie-georeferencement-reseaux/",
     "label": "Underground Utility Mapping Mauritius",
     "seo": {
-      "title": "Underground Utility Mapping Mauritius | GEORESEAUX MAURITIUS",
+      "title": "Underground Utility Mapping Mauritius | Georeseaux Mauritius",
       "description": "Underground utility mapping and georeferencing in Mauritius and Rodrigues: coordinates, accuracy and deliverables for asset management and future works."
     },
     "h1": "Underground Utility Mapping Mauritius",
@@ -846,7 +865,7 @@ export const sousPages: typeof FR.sousPages = {
     "path": "/detection-georadar/",
     "label": "Ground penetrating radar",
     "seo": {
-      "title": "GPR Utility Detection in Mauritius | GEORESEAUX MAURITIUS",
+      "title": "GPR Utility Detection in Mauritius | Georeseaux Mauritius",
       "description": "Ground penetrating radar (GPR) to locate buried utilities, ducts and structures, metallic or not, in Mauritius and Rodrigues, without digging. GEORESEAUX MAURITIUS."
     },
     "h1": "Ground penetrating radar utility detection in Mauritius and Rodrigues",
@@ -888,7 +907,7 @@ export const sousPages: typeof FR.sousPages = {
     "path": "/sondes-tracables-localisateur/",
     "label": "Traceable sondes",
     "seo": {
-      "title": "Traceable Sondes and Sonde Locating | GEORESEAUX MAURITIUS",
+      "title": "Traceable Sondes and Sonde Locating | Georeseaux Mauritius",
       "description": "Transmitting sondes and a locator to follow the route of a non-metallic pipe or a drain in Mauritius and Rodrigues. GEORESEAUX MAURITIUS."
     },
     "h1": "Traceable sondes and sonde locating in Mauritius and Rodrigues",
@@ -930,7 +949,7 @@ export const sousPages: typeof FR.sousPages = {
     "path": "/detection-electromagnetique/",
     "label": "Electromagnetic detection",
     "seo": {
-      "title": "Electromagnetic Utility Locating Mauritius | GEORESEAUX MAURITIUS",
+      "title": "Electromagnetic Utility Locating Mauritius | Georeseaux Mauritius",
       "description": "Electromagnetic locator and signal generator to trace buried metallic cables and pipes in Mauritius and Rodrigues before works. GEORESEAUX MAURITIUS."
     },
     "h1": "Electromagnetic utility locating in Mauritius and Rodrigues",
@@ -972,7 +991,7 @@ export const sousPages: typeof FR.sousPages = {
     "path": "/aiguilles-detectables/",
     "label": "Traceable rodders",
     "seo": {
-      "title": "Traceable Rodders for Duct Tracing | GEORESEAUX MAURITIUS",
+      "title": "Traceable Rodders for Duct Tracing | Georeseaux Mauritius",
       "description": "Traceable rodder to follow the route of ducts, conduits and small non-metallic pipes in Mauritius and Rodrigues. GEORESEAUX MAURITIUS."
     },
     "h1": "Traceable rodders in Mauritius and Rodrigues",
@@ -1014,7 +1033,7 @@ export const sousPages: typeof FR.sousPages = {
     "path": "/releve-gnss-topographie/",
     "label": "GNSS and topographic survey",
     "seo": {
-      "title": "GNSS Survey and Survey Pole Mauritius | GEORESEAUX MAURITIUS",
+      "title": "GNSS Survey and Survey Pole Mauritius | Georeseaux Mauritius",
       "description": "GNSS receiver on a survey pole to georeference buried utilities, manholes and structures in Mauritius and Rodrigues. GEORESEAUX MAURITIUS."
     },
     "h1": "GNSS survey and survey pole in Mauritius and Rodrigues",
@@ -1056,7 +1075,7 @@ export const sousPages: typeof FR.sousPages = {
     "path": "/logiciels-cartographie-topographie/",
     "label": "Mapping software",
     "seo": {
-      "title": "GIS and CAD Utility Mapping Mauritius | GEORESEAUX MAURITIUS",
+      "title": "GIS and CAD Utility Mapping Mauritius | Georeseaux Mauritius",
       "description": "Mapping and surveying software to produce utility plans in CAD and GIS: DWG, DXF, SHP, KML, PDF. Mauritius and Rodrigues. GEORESEAUX MAURITIUS."
     },
     "h1": "Mapping and surveying software",
@@ -1091,6 +1110,42 @@ export const sousPages: typeof FR.sousPages = {
       {
         "heading": "Information or quote request",
         "text": "Tell us the expected format, the coordinate system and the existing plans you can share. Our team will confirm the scope after reviewing the information."
+      }
+    ]
+  },
+  detectionCables: {
+    "path": "/detection-cables-enterres/",
+    "label": "Underground cable locating",
+    "seo": {
+      "title": "Underground Cable Locating in Mauritius | Georeseaux Mauritius",
+      "description": "Locating buried cables in Mauritius and Rodrigues: power, outdoor lighting, telecom and fibre, before works or to update your plans. GEORESEAUX MAURITIUS."
+    },
+    "h1": "Underground cable locating in Mauritius and Rodrigues",
+    "heroImage": "/img/accueil/detection-hero.png",
+    "image": "/img/technologies/detection-electromagnetique.jpg",
+    "imageAlt": "Electromagnetic locating of buried cables in Mauritius",
+    "intro": [
+      "A power cable or fibre cut during works means an outage, a hazard for the crew and a costly repair. Locating cables before digging reduces that risk."
+    ],
+    "tags": [
+      "Power • Outdoor lighting • Telecom and fibre"
+    ],
+    "sections": [
+      {
+        "heading": "Which cables can be located?",
+        "text": "Power cables, outdoor lighting networks, telecom cables and fibre-optic ducts. Metallic cables are traced by electromagnetic locating. Empty or non-metallic ducts can be traced with a traceable rodder, and ground-penetrating radar completes the survey when the cable cannot be accessed."
+      },
+      {
+        "heading": "How does the intervention work?",
+        "text": "We first review the available plans and site access. On site, the routes found are marked on the ground, then can be surveyed with GNSS and drawn on a georeferenced plan. Detection does not replace the applicable regulatory obligations and safety measures."
+      },
+      {
+        "heading": "Who is this service for?",
+        "text": "Contractors, electricians, developers, engineering firms, hotels, site managers and local authorities. The scope of the intervention is defined case by case."
+      },
+      {
+        "heading": "Information or quote request",
+        "text": "Tell us the area concerned, the types of cables you are looking for and the plans available. Our team will confirm feasibility and the proposed scope after reviewing the information."
       }
     ]
   },

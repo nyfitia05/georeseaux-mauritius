@@ -1,5 +1,6 @@
 import { Seo } from "@/components/Seo";
 import { Container } from "@/components/Container";
+import { cn } from "@/lib/utils";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal } from "@/components/Reveal";
 import { FlowLine } from "@/components/FlowLine";
@@ -38,6 +39,17 @@ export default function CartographiePatrimoniale() {
           <FlowLine steps={cartographiePatrimoniale.flow} className="justify-center" />
         </Container>
       </section>
+
+      {cartographiePatrimoniale.details.map((d, i) => (
+        <section key={d.heading} className={cn("py-[35px]", i % 2 === 0 ? "bg-blue-50/60" : "bg-paper")}>
+          <Container className="max-w-3xl">
+            <SectionHeading className="mb-4">{d.heading}</SectionHeading>
+            <Reveal>
+              <p className="text-lg leading-relaxed text-ink-soft">{d.text}</p>
+            </Reveal>
+          </Container>
+        </section>
+      ))}
 
       <CtaBanner label={cartographiePatrimoniale.cta} to={nav.devisCta.href} />
     </>

@@ -173,6 +173,9 @@ export const home = {
     // hero — la vraie liste de secteurs (11 items) est une bannière séparée,
     // juste sous les 3 cartes ; voir `audiences` ci-dessous.
     h1: "Détecter. Localiser. Cartographier.",
+    // Complément du H1 lu par Google et les lecteurs d'écran (invisible à
+    // l'écran : le slogan de la plaquette reste seul affiché).
+    h1Seo: "Détection et cartographie des réseaux enterrés à Maurice",
     cta: "Demander un devis",
     body: "De la recherche des réseaux enterrés à leur cartographie et à leur surveillance, GEORESEAUX MAURITIUS accompagne les gestionnaires de sites dans la connaissance et le suivi de leurs infrastructures.",
   },
@@ -537,7 +540,7 @@ export const pageCartographie = {
 // LA PLAQUETTE, MÊME MOT").
 export const detection = {
   seo: {
-    title: "Détection de Réseaux Enterrés | GEORESEAUX MAURITIUS",
+    title: "Détection de réseaux enterrés à Maurice | Georeseaux Mauritius",
     description: "Détection de réseaux enterrés à l'Île Maurice : géoradar, détection électromagnétique, sondes traçables et repérage des ouvrages, sans travaux destructifs.",
   },
   hero: {
@@ -608,7 +611,7 @@ export const detection = {
 // "Restitutions possibles" ni "Chaîne de valeur" (absents de la plaquette).
 export const releves = {
   seo: {
-    title: "Cartographie des Réseaux Enterrés | GEORESEAUX MAURITIUS",
+    title: "Cartographie des réseaux enterrés à Maurice | Georeseaux Mauritius",
     description: "Cartographie des réseaux enterrés à l'Île Maurice : tracés, ouvrages, profondeurs relevées et géoréférencement, restitués en plans clairs et exploitables.",
   },
   hero: {
@@ -637,7 +640,7 @@ export const releves = {
 // ---------------------------------------------------------------------------
 export const cartographiePatrimoniale = {
   seo: {
-    title: "Cartographie Patrimoniale des Réseaux | GEORESEAUX MAURITIUS",
+    title: "Cartographie patrimoniale des réseaux à Maurice | Georeseaux Mauritius",
     description: "Cartographie patrimoniale des réseaux à l'Île Maurice : reconstituer la mémoire technique de vos réseaux, par bâtiment ou par zone, et la compléter à chaque intervention.",
   },
   hero: {
@@ -650,6 +653,12 @@ export const cartographiePatrimoniale = {
   },
   flow: ["INVESTIGUER", "LOCALISER", "RELEVER", "CARTOGRAPHIER", "CAPITALISER"],
   cta: "Étudier mon projet de cartographie",
+  details: [
+    { heading: "Pourquoi cartographier son patrimoine de réseaux ?", text: "Sans plan fiable, chaque fuite, chaque extension et chaque chantier commence par une recherche. Une cartographie à jour fait gagner du temps aux équipes techniques, réduit le risque d'endommager un réseau pendant des travaux et facilite les échanges avec les entreprises et les bureaux d'études." },
+    { heading: "Ce que contient la cartographie", text: "Le tracé des réseaux identifiés, les regards, vannes et autres ouvrages, les profondeurs relevées lorsqu'elles sont mesurables et le géoréférencement de l'ensemble. Le plan est remis dans un format exploitable, en SIG ou en DAO selon vos outils." },
+    { heading: "Avancer étape par étape", text: "Vous pouvez commencer par la zone la plus sensible, un bâtiment ou un seul type de réseau. À chaque nouvelle intervention, les informations relevées viennent compléter le plan existant : la mémoire technique du site se construit au fil du temps, sans tout refaire." },
+    { heading: "Pour quels sites ?", text: "Résidences et copropriétés, hôtels, sites industriels, golfs, domaines agricoles et collectivités : tout site de Maurice ou de Rodrigues dont les réseaux enterrés ont évolué au fil des années." },
+  ],
 };
 
 // ---------------------------------------------------------------------------
@@ -662,7 +671,7 @@ export const cartographiePatrimoniale = {
 // "Détecter. Cartographier. Surveiller." (absentes de la plaquette).
 export const monitoring = {
   seo: {
-    title: "Monitoring des Réseaux & Équipements | GEORESEAUX MAURITIUS",
+    title: "Monitoring des réseaux et équipements à Maurice | Georeseaux Mauritius",
     description: "Surveillance à distance des réseaux d'eau à l'Île Maurice : consommations, niveaux, relevage, surpression, forages et alertes en cas d'anomalie.",
   },
   hero: {
@@ -732,7 +741,7 @@ export const monitoring = {
 // ---------------------------------------------------------------------------
 export const copropriete = {
   seo: {
-    title: "Plan & Cartographie des Réseaux de Copropriété | GEORESEAUX MAURITIUS",
+    title: "Plan des réseaux de copropriété à Maurice | Georeseaux Mauritius",
     description: "Plan et cartographie des réseaux de copropriété à l'Île Maurice : recherche des réseaux, localisation des tracés et des regards, création ou mise à jour des plans.",
   },
   hero: {
@@ -773,7 +782,7 @@ export const copropriete = {
 // ---------------------------------------------------------------------------
 export const secteurs = {
   seo: {
-    title: "Nos Secteurs | GEORESEAUX MAURITIUS",
+    title: "Secteurs : syndics, hôtels, BTP à Maurice | Georeseaux Mauritius",
     description: "Syndics, hôtels, industries, collectivités, promoteurs, entreprises de travaux : les solutions de détection et de cartographie de GEORESEAUX MAURITIUS par secteur.",
   },
   hero: { h1: "Des solutions adaptées à chaque patrimoine" },
@@ -805,6 +814,12 @@ export const secteurs = {
       text: "Détection • Localisation • Cartographie • Monitoring.",
     },
   ] satisfies CardItem[],
+  details: [
+    { heading: "Syndics, copropriétés et gestionnaires de patrimoine", text: "Les plans des réseaux d'une résidence sont souvent incomplets ou perdus au fil des travaux. Nous retrouvons le tracé des conduites et l'emplacement des regards, puis nous créons ou mettons à jour le plan, bâtiment par bâtiment si besoin." },
+    { heading: "Hôtels et établissements", text: "Sur un site hôtelier, les réseaux d'eau, d'arrosage, d'électricité et de télécom se croisent sous les jardins, les allées et les abords des piscines. Une cartographie claire aide les équipes techniques à intervenir vite et à préparer les rénovations sans casse." },
+    { heading: "Entreprises de travaux, promoteurs et bureaux d'études", text: "Avant un terrassement ou une tranchée, nous repérons les réseaux présents sur l'emprise du chantier et les matérialisons au sol. Les relevés peuvent être remis sous forme de plan géoréférencé, pour les études et le dossier du projet." },
+    { heading: "Industries, collectivités et exploitants de réseaux", text: "Sur les sites étendus et les réseaux publics, nous intervenons par zone ou par famille de réseaux. Les informations recueillies sont structurées pour alimenter un SIG et compléter la documentation existante à chaque nouvelle intervention." },
+  ],
 };
 
 // Sous-ensemble utilisé sur l'accueil : le menu principal ne liste que ces six
@@ -827,7 +842,7 @@ export const secteursMenu = [
 // ---------------------------------------------------------------------------
 export const methodologie = {
   seo: {
-    title: "Méthodologie | GEORESEAUX MAURITIUS",
+    title: "Méthode de détection des réseaux à Maurice | Georeseaux Mauritius",
     description: "La méthode GEORESEAUX MAURITIUS en 6 étapes : analyse du besoin, préparation, investigation terrain, traitement des données, cartographie et restitution.",
   },
   hero: { h1: "De l'analyse du besoin à la restitution" },
@@ -870,7 +885,7 @@ export const methodologie = {
 // ---------------------------------------------------------------------------
 export const aPropos = {
   seo: {
-    title: "À Propos | GEORESEAUX MAURITIUS",
+    title: "À propos de Georeseaux Mauritius, réseaux enterrés à Maurice",
     description: "GEORESEAUX MAURITIUS accompagne les professionnels et gestionnaires de patrimoine à l'Île Maurice dans la connaissance de leurs réseaux et infrastructures enterrés.",
   },
   hero: {
@@ -888,6 +903,12 @@ export const aPropos = {
       "Réactivité",
     ],
   },
+  details: [
+    { heading: "Ce que nous faisons à Maurice et Rodrigues", text: "GEORESEAUX MAURITIUS détecte, localise et cartographie les réseaux enterrés : eau potable, eaux usées et pluviales, arrosage, électricité, télécom et fibre, éclairage extérieur. Une mission peut se limiter au repérage d'un tracé avant des travaux ou aller jusqu'au plan complet d'un site, géoréférencé et complété au fil des interventions." },
+    { heading: "Plusieurs technologies, choisies selon le terrain", text: "Aucune méthode ne trouve tous les réseaux dans tous les sols. Selon la nature des conduites et des câbles, leur profondeur et l'environnement, nous combinons le géoradar, la détection électromagnétique, les sondes traçables et les aiguilles détectables. Les positions relevées sont ensuite géoréférencées par GNSS et reportées sur plan, en SIG ou en DAO." },
+    { heading: "Pour qui nous travaillons", text: "Syndics et copropriétés, hôtels et établissements, industries, collectivités, promoteurs et maîtres d'ouvrage, bureaux d'études, entreprises de travaux et exploitants de réseaux. Chaque demande est étudiée au cas par cas, à partir des plans et des informations dont vous disposez." },
+    { heading: "Une activité de Water Leak Group", text: "GEORESEAUX MAURITIUS fait partie de Water Leak Group, qui réunit à Maurice la recherche de fuites, la cartographie des réseaux, le suivi de l'eau et la formation technique. Quand une fuite est en cause, la recherche est confiée à Water Leak Expert, l'activité du groupe dédiée à la détection de fuites." },
+  ],
 };
 
 // ---------------------------------------------------------------------------
@@ -900,7 +921,7 @@ export const aPropos = {
 // Documents / Coordonnées).
 export const devis = {
   seo: {
-    title: "Préparer un Devis | GEORESEAUX MAURITIUS",
+    title: "Devis détection de réseaux à Maurice | Georeseaux Mauritius",
     description: "Préparez votre devis de détection ou de cartographie de réseaux à l'Île Maurice : décrivez votre site et votre besoin, GEORESEAUX MAURITIUS étudie votre demande.",
   },
   hero: {
@@ -1103,7 +1124,7 @@ export interface SousPage {
   sections: { heading: string; text: string }[];
 }
 
-export const sousPages: Record<"localisationCanalisations" | "detectionAvantTravaux" | "localisationIrrigation" | "cartographieGeoreferencement" | "detectionGeoradar" | "sondesTracables" | "detectionElectromagnetique" | "aiguillesDetectables" | "releveGnss" | "logicielsCartographie", SousPage> = {
+export const sousPages: Record<"localisationCanalisations" | "detectionAvantTravaux" | "localisationIrrigation" | "cartographieGeoreferencement" | "detectionGeoradar" | "sondesTracables" | "detectionElectromagnetique" | "aiguillesDetectables" | "releveGnss" | "logicielsCartographie" | "detectionCables", SousPage> = {
   localisationCanalisations: {
     "path": "/localisation-canalisations/",
     "label": "Localisation de canalisations",
@@ -1140,7 +1161,7 @@ export const sousPages: Record<"localisationCanalisations" | "detectionAvantTrav
     "path": "/detection-reseaux-avant-travaux/",
     "label": "Détection avant terrassement",
     "seo": {
-      "title": "Détection de réseaux avant travaux et terrassement",
+      "title": "Détection de réseaux avant travaux et terrassement à Maurice",
       "description": "Détection de réseaux avant travaux et terrassement à Maurice et Rodrigues : repérage des réseaux enterrés pour préparer le chantier. GEORESEAUX MAURITIUS."
     },
     "h1": "Détection avant terrassement à Maurice et Rodrigues",
@@ -1172,7 +1193,7 @@ export const sousPages: Record<"localisationCanalisations" | "detectionAvantTrav
     "path": "/localisation-reseaux-irrigation/",
     "label": "Localisation réseaux d’irrigation",
     "seo": {
-      "title": "Localisation de réseaux d’irrigation enterrés",
+      "title": "Localisation de réseaux d’irrigation enterrés à Maurice",
       "description": "Localisation de réseaux d’irrigation enterrés à Maurice et Rodrigues : recherche de conduites pour golfs, domaines privés et exploitations agricoles."
     },
     "h1": "Localisation réseaux d’irrigation à Maurice et Rodrigues",
@@ -1483,6 +1504,42 @@ export const sousPages: Record<"localisationCanalisations" | "detectionAvantTrav
       {
         "heading": "Demande d’information ou de devis",
         "text": "Indiquez le format attendu, le système de coordonnées et les plans existants que vous pouvez transmettre. Notre équipe précisera le périmètre proposé après examen des informations transmises."
+      }
+    ]
+  },
+  detectionCables: {
+    "path": "/detection-cables-enterres/",
+    "label": "Détection de câbles enterrés",
+    "seo": {
+      "title": "Détection de câbles électriques et fibre enterrés à Maurice",
+      "description": "Détection et localisation de câbles enterrés à Maurice et Rodrigues : électricité, éclairage extérieur, télécom et fibre, avant travaux ou pour mettre à jour vos plans."
+    },
+    "h1": "Détection de câbles enterrés à Maurice et Rodrigues",
+    "heroImage": "/img/accueil/detection-hero.png",
+    "image": "/img/technologies/detection-electromagnetique.jpg",
+    "imageAlt": "Détection électromagnétique de câbles enterrés à Maurice",
+    "intro": [
+      "Un câble électrique ou une fibre arrachés pendant des travaux, c’est une coupure, un danger pour les équipes et une réparation coûteuse. Repérer les câbles avant de creuser réduit ce risque."
+    ],
+    "tags": [
+      "Électricité • Éclairage extérieur • Télécom et fibre"
+    ],
+    "sections": [
+      {
+        "heading": "Quels câbles peut-on localiser ?",
+        "text": "Câbles électriques, réseaux d’éclairage extérieur, câbles télécom et fourreaux de fibre optique. Les câbles métalliques se suivent par détection électromagnétique. Les fourreaux vides ou non métalliques peuvent être tracés avec une aiguille détectable, et le géoradar complète l’investigation lorsque le câble n’est pas accessible."
+      },
+      {
+        "heading": "Comment se déroule l’intervention ?",
+        "text": "Nous étudions d’abord les plans disponibles et les accès au site. Sur le terrain, les tracés repérés sont marqués au sol, puis peuvent être relevés par GNSS et reportés sur un plan géoréférencé. La détection ne remplace pas les obligations réglementaires et mesures de sécurité applicables."
+      },
+      {
+        "heading": "À qui s’adresse cette prestation ?",
+        "text": "Entreprises de travaux, électriciens, promoteurs, bureaux d’études, hôtels, gestionnaires de sites et collectivités. Le périmètre de l’intervention est déterminé au cas par cas."
+      },
+      {
+        "heading": "Demande d’information ou de devis",
+        "text": "Indiquez l’emprise concernée, les types de câbles recherchés et les plans disponibles. Notre équipe précisera la faisabilité et le périmètre proposé après examen des informations transmises."
       }
     ]
   },

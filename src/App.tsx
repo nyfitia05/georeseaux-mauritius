@@ -46,6 +46,7 @@ export default function App() {
           <Route path="aiguilles-detectables" element={<SousPage id="aiguillesDetectables" />} />
           <Route path="releve-gnss-topographie" element={<SousPage id="releveGnss" />} />
           <Route path="logiciels-cartographie-topographie" element={<SousPage id="logicielsCartographie" />} />
+          <Route path="detection-cables-enterres" element={<SousPage id="detectionCables" />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

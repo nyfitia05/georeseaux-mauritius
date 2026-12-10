@@ -35,6 +35,7 @@ export function HomeHero() {
             className="font-display text-[34px] font-extrabold leading-[1.1] tracking-[-0.01em] text-white sm:text-5xl lg:whitespace-nowrap lg:text-[60px]"
           >
             {lead} <span className="text-yellow-500">{accent}</span>
+            <span className="sr-only"> {home.hero.h1Seo}</span>
           </motion.h1>
 
           <motion.p {...stage(0.3)} className="mt-5 max-w-xl font-display text-xl font-bold leading-snug text-white sm:text-2xl">

@@ -55,11 +55,12 @@ const ROUTES = [
   { path: "/aiguilles-detectables/", seo: (c) => c.sousPages.aiguillesDetectables.seo },
   { path: "/releve-gnss-topographie/", seo: (c) => c.sousPages.releveGnss.seo },
   { path: "/logiciels-cartographie-topographie/", seo: (c) => c.sousPages.logicielsCartographie.seo },
+  { path: "/detection-cables-enterres/", seo: (c) => c.sousPages.detectionCables.seo },
   {
     path: "/devis-express/",
     // Mêmes textes que src/pages/DevisExpress.tsx.
     seo: (c, lang) => ({
-      title: `${c.home.closing.heading} | GEORESEAUX MAURITIUS`,
+      title: `${c.home.closing.heading} | Georeseaux Mauritius`,
       description:
         lang === "en"
           ? "Tell us about your site: share your plans and information, and GEORESEAUX MAURITIUS will review your needs and define the right intervention in Mauritius."
