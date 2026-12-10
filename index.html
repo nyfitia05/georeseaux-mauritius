@@ -82,5 +82,15 @@
   <body class="bg-paper text-ink font-sans antialiased">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
-  </body>
+  <script>
+/* Comptage des demandes (déc. 2026) : appels, WhatsApp, e-mails et formulaires, envoyés à Google Analytics */
+(function(){function s(n,p){if(typeof gtag==='function'){gtag('event',n,p||{});}}
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var h=a.getAttribute('href')||'';var pg=location.pathname;
+if(h.indexOf('tel:')===0){s('clic_telephone',{numero:h.slice(4),page:pg});}
+else if(/wa\.me|whatsapp/i.test(h)){s('clic_whatsapp',{page:pg});}
+else if(h.indexOf('mailto:')===0){s('clic_email',{page:pg});}},true);
+document.addEventListener('submit',function(e){var f=e.target;s('formulaire_envoye',{formulaire:(f&&(f.getAttribute('name')||f.id))||'formulaire',page:location.pathname});},true);
+if(window.emailjs&&typeof emailjs.send==='function'){var o=emailjs.send;emailjs.send=function(){return o.apply(this,arguments).then(function(r){s('formulaire_envoye',{formulaire:'emailjs',page:location.pathname});return r;});};}})();
+</script>
+</body>
 </html>

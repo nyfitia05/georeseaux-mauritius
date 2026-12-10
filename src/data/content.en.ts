@@ -74,7 +74,7 @@ export const nav: typeof FR.nav = {
 
 export const home: typeof FR.home = {
   seo: {
-    title: "Underground Network Detection & Mapping | GEORESEAUX MAURITIUS",
+    title: "Underground Utility Detection & Mapping in Mauritius | Georeseaux",
     description: "Detection, location and mapping of underground networks in Mauritius, without destructive works. GEORESEAUX MAURITIUS supports site managers, property managers and businesses.",
   },
   hero: {
@@ -158,11 +158,18 @@ export const accueil: typeof FR.accueil = {
     title: "Our",
     accent: "technologies",
     items: [
-      { title: "Ground-penetrating radar", text: "Subsurface investigation and search for buried networks and structures.", image: "/img/technologies/georadar.jpg" },
-      { title: "Electromagnetic detection", text: "Locating and tracing metallic and non-metallic networks.", image: "/img/technologies/detection-electromagnetique.jpg" },
-      { title: "Traceable sondes", text: "Locating pipes and structures that cannot be detected by electromagnetic methods.", image: "/img/technologies/sondes-tracables.jpg" },
-      { title: "Positioning and georeferencing", text: "Accurate GPS/GNSS surveys integrated into a coordinate system.", image: "/img/technologies/positionnement-georeferencement.jpg" },
+      { title: "Ground-penetrating radar", text: "Subsurface investigation and search for buried networks and structures.", image: "/img/technologies/georadar.jpg", href: "/detection-georadar/" },
+      { title: "Electromagnetic detection", text: "Locating and tracing metallic and non-metallic networks.", image: "/img/technologies/detection-electromagnetique.jpg", href: "/detection-electromagnetique/" },
+      { title: "Traceable sondes", text: "Locating pipes and structures that cannot be detected by electromagnetic methods.", image: "/img/technologies/sondes-tracables.jpg", href: "/sondes-tracables-localisateur/" },
+      { title: "Positioning and georeferencing", text: "Accurate GPS/GNSS surveys integrated into a coordinate system.", image: "/img/technologies/positionnement-georeferencement.jpg", href: "/releve-gnss-topographie/" },
     ],
+    more: {
+      label: "See also:",
+      links: [
+        { label: "Detectable marker needles", href: "/aiguilles-detectables/" },
+        { label: "Mapping and surveying software", href: "/logiciels-cartographie-topographie/" },
+      ],
+    },
   },
   secteurs: {
     title: "Our",
@@ -205,7 +212,7 @@ export const accueil: typeof FR.accueil = {
       "Technical conclusions and any recommendations",
     ],
     coverTitle: "INTERVENTION REPORT",
-    coverFields: ["Project:", "Site:", "Date:"],
+    coverFields: [],
     imageAlt: "Pages of a GEORESEAUX MAURITIUS intervention report",
   },
   exemples: {

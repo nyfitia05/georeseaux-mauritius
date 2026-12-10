@@ -159,7 +159,7 @@ export const nav = {
 // 6 items, grille Secteurs, bloc Méthodologie) a été retiré de cette page.
 export const home = {
   seo: {
-    title: "Détection & Cartographie des Réseaux | GEORESEAUX MAURITIUS",
+    title: "Détection et cartographie des réseaux enterrés à Maurice | Georeseaux",
     description: "Détection, localisation et cartographie des réseaux enterrés à l'Île Maurice, sans travaux destructifs. GEORESEAUX MAURITIUS accompagne gestionnaires, syndics et entreprises.",
   },
   hero: {
@@ -286,23 +286,34 @@ export const accueil = {
         title: "Géoradar",
         text: "Investigation du sous-sol et recherche des réseaux et ouvrages enterrés.",
         image: "/img/technologies/georadar.jpg",
+        href: "/detection-georadar/",
       },
       {
         title: "Détection électromagnétique",
         text: "Repérage et suivi des réseaux métalliques et non métalliques.",
         image: "/img/technologies/detection-electromagnetique.jpg",
+        href: "/detection-electromagnetique/",
       },
       {
         title: "Sondes traçables",
         text: "Localisation des canalisations et ouvrages non détectables par méthodes électromagnétiques.",
         image: "/img/technologies/sondes-tracables.jpg",
+        href: "/sondes-tracables-localisateur/",
       },
       {
         title: "Positionnement et géoréférencement",
         text: "Relevés précis GPS/GNSS et intégration dans un système de coordonnées.",
         image: "/img/technologies/positionnement-georeferencement.jpg",
+        href: "/releve-gnss-topographie/",
       },
     ],
+    more: {
+      label: "Voir aussi :",
+      links: [
+        { label: "Aiguilles détectables", href: "/aiguilles-detectables/" },
+        { label: "Logiciels de cartographie et topographie", href: "/logiciels-cartographie-topographie/" },
+      ],
+    },
   },
   secteurs: {
     title: "Nos secteurs",
@@ -345,7 +356,7 @@ export const accueil = {
       "Les conclusions techniques et préconisations éventuelles",
     ],
     coverTitle: "RAPPORT D'INTERVENTION",
-    coverFields: ["Projet :", "Site :", "Date :"],
+    coverFields: [] as string[],
     imageAlt: "Pages d'un rapport d'intervention GEORESEAUX MAURITIUS",
   },
   exemples: {

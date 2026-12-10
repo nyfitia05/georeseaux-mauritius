@@ -55,7 +55,7 @@ function Expertises() {
 }
 
 function Technologies() {
-  const { title, accent, items } = accueil.technologies;
+  const { title, accent, items, more } = accueil.technologies;
   return (
     <section className="bg-white py-8">
       <Container>
@@ -63,18 +63,29 @@ function Technologies() {
         <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {items.map((item, i) => (
             <Reveal key={item.title} delay={i * 0.05}>
-              <article className={cn(card, "flex h-full flex-col")}>
-                <div className="aspect-[3/2] overflow-hidden">
-                  <img src={item.image} alt={item.title} loading="lazy" className="h-full w-full object-cover" />
-                </div>
-                <div className="p-5">
-                  <h3 className="font-display text-base font-bold leading-snug text-blue-600">{item.title}</h3>
-                  <p className="mt-1.5 text-[15px] leading-snug text-ink-soft">{item.text}</p>
-                </div>
-              </article>
+              <Link to={item.href} className="group block h-full">
+                <article className={cn(card, "flex h-full flex-col transition-shadow group-hover:shadow-md")}>
+                  <div className="aspect-[3/2] overflow-hidden">
+                    <img src={item.image} alt={item.title} loading="lazy" className="h-full w-full object-cover" />
+                  </div>
+                  <div className="p-5">
+                    <h3 className="font-display text-base font-bold leading-snug text-blue-600 group-hover:underline">{item.title}</h3>
+                    <p className="mt-1.5 text-[15px] leading-snug text-ink-soft">{item.text}</p>
+                  </div>
+                </article>
+              </Link>
             </Reveal>
           ))}
         </div>
+        <p className="mt-4 text-[15px] text-ink-soft">
+          {more.label}{" "}
+          {more.links.map((l, i) => (
+            <span key={l.href}>
+              {i > 0 && " · "}
+              <Link to={l.href} className="font-semibold text-blue-600 underline-offset-2 hover:underline">{l.label}</Link>
+            </span>
+          ))}
+        </p>
       </Container>
     </section>
   );
