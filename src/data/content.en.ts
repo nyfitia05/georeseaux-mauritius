@@ -302,7 +302,7 @@ export const pageCartographie: typeof FR.pageCartographie = {
   realisations: {
     title: "Sample",
     accent: "deliverables",
-    intro: "A few real plans produced on site, available to view and download.",
+    intro: "A few real plans produced on site, available to view online.",
     view: "View the plan",
     download: "Download",
     close: "Close",

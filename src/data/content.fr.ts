@@ -450,7 +450,7 @@ export const pageCartographie = {
   realisations: {
     title: "Exemples de",
     accent: "livrables",
-    intro: "Quelques plans réels produits sur des chantiers, consultables et téléchargeables.",
+    intro: "Quelques plans réels produits sur des chantiers, à consulter en ligne.",
     view: "Voir le plan",
     download: "Télécharger",
     close: "Fermer",

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Download, Eye, X } from "lucide-react";
+import { X } from "lucide-react";
 import { Container } from "@/components/Container";
 import { Reveal } from "@/components/Reveal";
 import { Title } from "@/components/Maquette";
@@ -8,7 +8,7 @@ type Item = { tag: string; title: string; text: string; image: string; pdf: stri
 
 /**
  * Exemples de livrables : cartes photo + 2 phrases, bouton « Voir » qui ouvre
- * le PDF dans une fenêtre (sur ordinateur) et bouton « Télécharger ».
+ * le PDF dans une fenêtre (sur ordinateur). Pas de bouton « Télécharger » (retiré en déc. 2026).
  * Sur petit écran, « Voir » ouvre le PDF dans un nouvel onglet (lecteur du
  * téléphone), plus fiable qu'un PDF intégré.
  */
@@ -17,7 +17,6 @@ export function Realisations({
   accent,
   intro,
   view,
-  download,
   close,
   items,
 }: {
@@ -25,7 +24,7 @@ export function Realisations({
   accent: string;
   intro: string;
   view: string;
-  download: string;
+  download?: string;
   close: string;
   items: Item[];
 }) {
@@ -70,12 +69,7 @@ export function Realisations({
                   <p className="mt-2 flex-1 text-[15px] leading-relaxed text-ink-soft">{item.text}</p>
                   <div className="mt-5 flex flex-wrap gap-2.5">
                     <a href={item.pdf} target="_blank" rel="noopener" onClick={show(item)} className={`${btn} bg-yellow-500 text-blue-900 hover:bg-yellow-400`}>
-                      <Eye className="h-4 w-4" strokeWidth={2.4} aria-hidden />
                       {view}
-                    </a>
-                    <a href={item.pdf} download className={`${btn} border-2 border-blue-700 text-blue-700 hover:bg-blue-50`}>
-                      <Download className="h-4 w-4" strokeWidth={2.4} aria-hidden />
-                      {download}
                     </a>
                   </div>
                 </div>
@@ -96,15 +90,11 @@ export function Realisations({
           <div className="flex h-[92vh] w-full max-w-[1100px] flex-col bg-white shadow-2xl">
             <div className="flex items-center gap-3 border-b border-blue-100 px-4 py-2.5">
               <strong className="flex-1 truncate font-display text-[15px] text-blue-700">{open.title}</strong>
-              <a href={open.pdf} download className={`${btn} bg-yellow-500 text-blue-900 hover:bg-yellow-400`}>
-                <Download className="h-4 w-4" strokeWidth={2.4} aria-hidden />
-                {download}
-              </a>
               <button type="button" onClick={() => setOpen(null)} aria-label={close} className="flex h-10 w-10 items-center justify-center bg-blue-50 text-ink">
                 <X className="h-5 w-5" aria-hidden />
               </button>
             </div>
-            <iframe src={open.pdf} title={open.title} className="w-full flex-1 border-0 bg-[#525659]" />
+            <iframe src={`${open.pdf}#toolbar=0`} title={open.title} className="w-full flex-1 border-0 bg-[#525659]" />
           </div>
         </div>
       )}
