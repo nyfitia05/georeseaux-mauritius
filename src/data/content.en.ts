@@ -303,14 +303,14 @@ export const pageCartographie: typeof FR.pageCartographie = {
   realisations: {
     title: "Sample",
     accent: "deliverables",
-    intro: "A few real plans produced on site, available to view online.",
+    intro: "A few real plans produced by our team on a site in France (Montauroux, Var), available to view online. The same methods and deliverables are used in Mauritius.",
     view: "View the plan",
     download: "Download",
     close: "Close",
     items: [
       {
         tag: "Utility detection",
-        title: "Utility detection plan – road works",
+        title: "Utility detection plan – road works in France",
         text: "Detection of underground networks over 4,148 m² around a roundabout, ahead of road works. The detected networks are plotted on the georeferenced topographic survey.",
         image: "/img/realisations/geodetection-montauroux.jpg",
         pdf: "/rapports/plan-geodetection-montauroux.pdf",
@@ -912,8 +912,8 @@ export const sousPages: typeof FR.sousPages = {
     },
     "h1": "Traceable sondes and sonde locating in Mauritius and Rodrigues",
     "heroImage": "/img/exemples/voirie-urbaine.jpg",
-    "image": "/img/reseaux/ouvrages-accessoires.jpg",
-    "imageAlt": "Access chamber used to insert a traceable sonde into a pipe",
+    "image": "/img/technologies/sondes-tracables.jpg",
+    "imageAlt": "Traceable rod on its reel, used to push the sonde through a pipe",
     "intro": [
       "A traceable sonde is a small transmitter pushed along the inside of a pipe. At the surface, the locator picks up its signal and shows its position and depth.",
       "It is the standard method to follow a PVC, concrete or clay pipe, which no current can run along."

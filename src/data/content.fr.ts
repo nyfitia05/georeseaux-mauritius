@@ -453,14 +453,14 @@ export const pageCartographie = {
   realisations: {
     title: "Exemples de",
     accent: "livrables",
-    intro: "Quelques plans réels produits sur des chantiers, à consulter en ligne.",
+    intro: "Quelques plans réels produits par notre équipe sur un chantier en France (Montauroux, Var), à consulter en ligne. Les mêmes méthodes et les mêmes livrables sont utilisés à Maurice.",
     view: "Voir le plan",
     download: "Télécharger",
     close: "Fermer",
     items: [
       {
         tag: "Géodétection",
-        title: "Plan de géodétection – aménagement routier",
+        title: "Plan de géodétection – aménagement routier en France",
         text: "Détection des réseaux enterrés sur 4 148 m² autour d'un giratoire, avant travaux d'aménagement. Les réseaux détectés sont reportés sur le levé topographique géoréférencé.",
         image: "/img/realisations/geodetection-montauroux.jpg",
         pdf: "/rapports/plan-geodetection-montauroux.pdf",
@@ -1306,8 +1306,8 @@ export const sousPages: Record<"localisationCanalisations" | "detectionAvantTrav
     },
     "h1": "Sondes traçables et localisateur de sonde à Maurice et Rodrigues",
     "heroImage": "/img/exemples/voirie-urbaine.jpg",
-    "image": "/img/reseaux/ouvrages-accessoires.jpg",
-    "imageAlt": "Regard d’accès utilisé pour introduire une sonde traçable dans une canalisation",
+    "image": "/img/technologies/sondes-tracables.jpg",
+    "imageAlt": "Jonc traçable sur son dévidoir, utilisé pour faire avancer la sonde dans une canalisation",
     "intro": [
       "Une sonde traçable est un petit émetteur que l’on fait avancer à l’intérieur d’une canalisation. En surface, le localisateur capte son signal et indique sa position et sa profondeur.",
       "C’est la méthode de référence pour suivre une conduite en PVC, en béton ou en grès, qu’aucun courant ne peut parcourir."
